@@ -1,0 +1,11 @@
+# Data (too large for GitHub)
+data/
+*.h5ad
+clustering/extracted_matrix/
+clustering/results/
+clustering/clustering_results/markers.csv
+
+# Local clutter
+pbmc/
+__pycache__/
+.DS_Store
