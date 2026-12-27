@@ -113,4 +113,3 @@ All settings are in `config.py`.
 
 - `clustering.ipynb`: the original exploratory notebook, with the settings written inline. It names the groups by hand and has no similarity plot. It does not read `config.py`, and its extraction step is commented out, so run `00_extract.py` first.
 - `utils.py`: the plot-saving helper used by the scripts.
-- `results/`: output from an earlier run, with the same cell labels and marker table. The current scripts do not use it.
