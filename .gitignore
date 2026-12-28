@@ -1,11 +1,27 @@
 # Data (too large for GitHub)
 data/
 *.h5ad
+*.tar.gz
+*.bam
+*.bai
 clustering/extracted_matrix/
 clustering/results/
 clustering/clustering_results/markers.csv
 
-# Local clutter
+# Python environments
+.venv/
+venv/
 pbmc/
+
+# Python and Jupyter cache
 __pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Local clutter
 .DS_Store
+.vscode/
+.idea/
