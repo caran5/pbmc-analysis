@@ -32,8 +32,6 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-On the original machine, the environment already exists one level up: `source ../pbmc/bin/activate`.
-
 The input is the filtered count matrix from 10x Genomics (about 7.6 MB). `config.py` expects it at `../data/pbmc3k_filtered_gene_bc_matrices.tar.gz`. To download it:
 
 ```bash
